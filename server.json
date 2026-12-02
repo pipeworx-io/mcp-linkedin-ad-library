@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.pipeworx-io/linkedin-ad-library",
+  "title": "Linkedin Ad Library",
+  "description": "LinkedIn Ad Library MCP -- search and read the ads LinkedIn publishes in its public advertising…",
+  "version": "0.1.0",
+  "websiteUrl": "https://pipeworx.io/packs/linkedin-ad-library",
+  "repository": {
+    "url": "https://github.com/pipeworx-io/mcp-linkedin-ad-library",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://gateway.pipeworx.io/linkedin-ad-library/mcp"
+    }
+  ]
+}
